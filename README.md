@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Yashaswini Deore</h1>
-<h3 align="center">Aspiring Full Stack Developer | B.E. Computer Engg. | Java | DSA</h3>
+<h3 align="center"> Full Stack Developer | B.E. Computer Engg. | Java | DSA</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=Yashaswinideore&label=Profile%20views&color=0e75b6&style=flat" alt="Yashaswinideore" /> </p>
 
